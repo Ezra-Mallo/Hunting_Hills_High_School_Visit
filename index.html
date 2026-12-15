@@ -171,6 +171,13 @@ h1,h2,h3{margin:0;line-height:1.08;letter-spacing:-.025em;color:var(--dg)}
 .pz-tip{margin:0;font-size:.82rem;color:var(--mut)}
 .pz-tip span{display:block;font-weight:700;color:var(--dg);margin-top:4px}
 
+/* QR code on the home page (big screens only) */
+.collage .qr{position:absolute;right:0;bottom:0;z-index:3;display:flex;flex-direction:column;align-items:center;gap:6px;background:#fff;border-radius:16px;padding:10px 10px 8px;box-shadow:var(--sh);text-align:center}
+.collage .qr img{width:clamp(96px,17vh,170px);aspect-ratio:1;height:auto;display:block}
+.collage .qr span{font-weight:800;color:var(--dg);font-size:.78rem;line-height:1.2}
+.collage:has(.qr) .ring{display:none}
+@media (max-width:820px){.collage .qr{display:none}}
+
 /* ---------- small screens: still one screen per page ---------- */
 @media (max-width:820px){
   .bar .home-l img{height:26px}
@@ -229,10 +236,6 @@ h1,h2,h3{margin:0;line-height:1.08;letter-spacing:-.025em;color:var(--dg)}
   </nav>
 </header>
 
-
-
-
-
 <main class="stage">
 
   <!-- HOME -->
@@ -264,6 +267,8 @@ h1,h2,h3{margin:0;line-height:1.08;letter-spacing:-.025em;color:var(--dg)}
       <figure class="b"><img src="assets/home-2.jpg" data-alt="https://rdpolytech.ca/sites/default/files/styles/postcard_xs_576x576_1x/public/2024-01/BEL_0425_3840px.jpg.webp?h=da8a850f&amp;itok=wgQoxa1d|assets/placeholder-iaet.jpg" alt="Engineering technology students in the instrumentation lab at Red Deer Polytechnic"></figure>
       <figure class="c"><img src="assets/home-3.jpg" data-alt="https://rdpolytech.ca/sites/default/files/styles/postcard_xs_576x576_1x/public/2025-09/Productivity%20Postcard%20Homepage.jpg.webp?h=9855f42d&amp;itok=DS04rysr|assets/placeholder-computing.jpg" alt="A student and instructor working in a chemistry lab"></figure>
       <span class="ring" aria-hidden="true"></span>
+      <!-- QR code: save it as assets/QR.png. Shows on big screens only; hides itself if the file is missing. -->
+      <div class="qr"><img src="assets/QR.png" alt="QR code to open this site on your phone" onerror="this.closest('.qr').remove()"><span>Scan to open<br>on your phone</span></div>
     </div>
   </section>
 
