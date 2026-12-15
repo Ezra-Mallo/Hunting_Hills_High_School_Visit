@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hunting Hills High School visits Red Deer Polytechnic</title>
+<meta name="description" content="Live photos from the Hunting Hills High School visit to Red Deer Polytechnic, December 17, 2026.">
+<meta name="robots" content="noindex, nofollow"><!-- keeps the page out of search engines: it shows high-school students -->
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23004238'/%3E%3Ccircle cx='32' cy='32' r='13' fill='none' stroke='%23aadb1e' stroke-width='6'/%3E%3C/svg%3E">
+<style>
+:root{
+  --dg:#004238; --dg2:#002e27; --lime:#aadb1e; --lime2:#c4e86a; --mint:#eef5e6; --paper:#f6f8f3;
+  --text:#10241f; --mut:#5a6b63; --line:#dde7d7; --r:22px; --navh:64px;
+  --robotics:#aadb1e; --computing:#127c75; --iaet:#0b7a5f; --day:#344ba0;
+  --sh:0 2px 6px rgba(0,66,56,.06),0 18px 40px rgba(0,66,56,.12);
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html,body{height:100%}
+body{margin:0;font:16px/1.5 Inter,"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;color:var(--text);background:var(--paper);overflow:hidden}
+h1,h2,h3{margin:0;line-height:1.08;letter-spacing:-.025em;color:var(--dg)}
+:focus-visible{outline:3px solid var(--lime);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* ---------- top bar ---------- */
+.bar{height:var(--navh);display:flex;align-items:center;gap:8px;padding:0 clamp(14px,3vw,36px);background:#fff;border-bottom:1px solid var(--line);position:relative;z-index:5}
+.bar .home-l{display:flex;align-items:center;text-decoration:none;margin-right:auto}
+.bar .home-l img{height:34px;width:auto;display:block}
+.tabs{display:flex;gap:4px}
+.tabs a{text-decoration:none;color:var(--dg);font-weight:700;font-size:.95rem;padding:9px 16px;border-radius:999px;display:inline-flex;align-items:center;gap:8px}
+.tabs a:hover{background:var(--mint)}
+.tabs a[aria-current=page]{background:var(--dg);color:#fff}
+.dot{width:9px;height:9px;border-radius:50%;background:#ff4d4d;display:none}
+.is-live .dot{display:inline-block;animation:pulse 1.6s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 #ff4d4d99}70%{box-shadow:0 0 0 9px #ff4d4d00}100%{box-shadow:0 0 0 0 #ff4d4d00}}
+
+/* ---------- pages: one screen each, no page scrolling ---------- */
+.stage{position:relative;height:calc(100dvh - var(--navh));overflow:hidden}
+.page{position:absolute;inset:0;padding:clamp(18px,3.2vh,40px) clamp(16px,4vw,56px);display:flex;flex-direction:column;opacity:0;visibility:hidden;transform:translateY(14px);transition:opacity .45s ease,transform .45s ease,visibility 0s .45s}
+.page.on{opacity:1;visibility:visible;transform:none;transition:opacity .45s ease,transform .45s ease}
+.page-h{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:clamp(12px,2.4vh,26px)}
+.page-h h2{font-size:clamp(1.7rem,4.2vh,2.6rem)}
+.page-h p{margin:0;color:var(--mut);font-weight:600}
+
+
+/* ---------- HOME ---------- */
+#home{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(20px,4vw,64px);align-items:center}
+.logos{display:flex;align-items:center;gap:clamp(18px,3vw,40px);flex-wrap:wrap;margin-bottom:clamp(12px,2.6vh,28px)}
+.logos img{height:clamp(36px,6.4vh,60px);width:auto;display:block}
+.logos .sep{width:2px;align-self:stretch;background:var(--line)}
+.home-t h1{font-size:clamp(1.6rem,4.3vh,2.5rem);font-weight:850;max-width:20ch}
+.words{display:flex;gap:10px;flex-wrap:wrap;margin:clamp(10px,2vh,20px) 0}
+.words span{font-weight:800;font-size:clamp(1rem,2.4vh,1.25rem);color:var(--dg)}
+.words span::after{content:".";color:var(--lime)}
+.when{display:inline-flex;align-items:center;gap:10px;font-weight:700;color:var(--dg);background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 16px}
+.when::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--lime)}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:clamp(14px,2.6vh,28px)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 22px;border-radius:999px;font-weight:750;text-decoration:none;border:2px solid transparent;transition:transform .15s,background .15s;font-size:1rem}
+.btn:hover{transform:translateY(-1px)}
+.btn.dark{background:var(--dg);color:#fff}.btn.dark:hover{background:var(--dg2)}
+.btn.line{border-color:var(--dg);color:var(--dg)}.btn.line:hover{background:var(--mint)}
+.collage{position:relative;height:min(70vh,620px)}
+.collage figure{position:absolute;margin:0;border-radius:var(--r);overflow:hidden;box-shadow:var(--sh);background:var(--dg)}
+.collage img{width:100%;height:100%;object-fit:cover;display:block}
+.collage .a{inset:0 22% 30% 0}
+.collage .b{right:0;top:12%;width:46%;height:42%}
+.collage .c{left:10%;bottom:0;width:52%;height:40%;border:6px solid var(--paper)}
+.collage .ring{position:absolute;right:6%;bottom:4%;width:150px;height:150px;border:3px solid var(--lime);border-radius:50%}
+.collage .ring::after{content:"";position:absolute;inset:22px;border:3px solid var(--lime);border-radius:50%;opacity:.6}
+.collage figcaption{position:absolute;left:12px;bottom:12px;display:flex;align-items:center;gap:8px;background:#fff;color:var(--dg);font-weight:800;font-size:.85rem;padding:6px 13px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.18)}
+.collage figcaption i{width:10px;height:10px;border-radius:50%}
+.collage .b{border:6px solid #fff}
+.collage .a figcaption{top:14px;bottom:auto;left:14px}
+
+/* ---------- STATIONS ---------- */
+.st-grid{flex:1;min-height:0;display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(12px,2vw,24px)}
+.st{background:#fff;border-radius:var(--r);overflow:hidden;box-shadow:var(--sh);display:flex;flex-direction:column;min-height:0;border:1px solid var(--line)}
+.st .pic{flex:1;min-height:0;position:relative;background:var(--dg)}
+.st .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.st .body{padding:clamp(12px,2vh,20px) 20px;border-top:5px solid var(--c);display:flex;justify-content:space-between;align-items:center;gap:10px}
+.st h3{font-size:clamp(1.05rem,2.6vh,1.35rem)}
+.room{font-size:.78rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--dg);background:var(--mint);border-radius:8px;padding:5px 10px;white-space:nowrap}
+
+/* ---------- SCHEDULE ---------- */
+.sc-grid{flex:1;min-height:0;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:min(100%,460px);align-content:center;gap:clamp(12px,2vw,24px)}
+.sc{background:#fff;border-radius:var(--r);box-shadow:var(--sh);padding:clamp(18px,3.4vh,40px);border:1px solid var(--line);position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:center;min-height:0}
+.sc .lbl{display:flex;justify-content:space-between;align-items:center;font-weight:800;color:var(--iaet);text-transform:uppercase;letter-spacing:.08em;font-size:.82rem}
+.sc .time{white-space:nowrap;font-size:clamp(2rem,min(9vh,6vw),4.6rem);font-weight:850;color:var(--dg);letter-spacing:-.03em;margin:6px 0 4px}
+.sc .who{color:var(--mut);font-weight:650;margin:0 0 clamp(12px,2.4vh,22px)}
+.sc ol{list-style:none;margin:0;padding:0;display:flex;gap:8px;flex-wrap:wrap}
+.sc li{display:inline-flex;align-items:center;gap:8px;background:var(--paper);border-radius:999px;padding:7px 14px;font-weight:650;font-size:.95rem}
+.sc li i{width:10px;height:10px;border-radius:50%;background:var(--c)}
+.badge{font-size:.72rem;font-weight:800;letter-spacing:.06em;border-radius:999px;padding:4px 10px;background:#ff4d4d;color:#fff}
+.sc .arc{position:absolute;right:-70px;top:-70px;width:200px;height:200px;border:3px solid var(--lime);border-radius:50%;opacity:.7}
+
+/* ---------- PHOTOS: live slideshow ---------- */
+#photos .show{flex:1;min-height:0;display:grid;grid-template-rows:1fr auto;gap:12px}
+.viewer{position:relative;min-height:0;border-radius:var(--r);overflow:hidden;background:var(--dg2);box-shadow:var(--sh)}
+.viewer img,.viewer video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:0;transition:opacity .6s}
+.viewer .in{opacity:1}
+.viewer .cap{position:absolute;left:16px;bottom:16px;right:16px;display:flex;justify-content:space-between;align-items:center;gap:10px;color:#fff;font-weight:700;text-shadow:0 1px 6px #0008}
+.viewer .cap span:first-child{background:#00423899;backdrop-filter:blur(6px);padding:8px 14px;border-radius:999px}
+.tag{font-size:.72rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;padding:4px 9px;border-radius:7px;background:var(--c);color:#fff}
+.tag.robotics{color:var(--dg)}
+.vbtn{position:absolute;top:50%;transform:translateY(-50%);width:46px;height:46px;border-radius:50%;border:0;background:#ffffff26;color:#fff;font-size:1.5rem;cursor:pointer}
+.vbtn:hover{background:#ffffff40}.vbtn.p{left:14px}.vbtn.n{right:14px}
+.newpill{position:absolute;top:16px;right:16px;background:#ff4d4d;color:#fff;font-weight:800;font-size:.75rem;border-radius:7px;padding:4px 9px}
+.thumbs{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scrollbar-width:thin}
+.thumbs button{flex:none;width:84px;height:56px;border-radius:10px;overflow:hidden;border:3px solid transparent;padding:0;cursor:pointer;background:var(--mint)}
+.thumbs button[aria-current=true]{border-color:var(--lime)}
+.thumbs img,.thumbs video{width:100%;height:100%;object-fit:cover;display:block}
+.waiting{flex:1;display:grid;place-items:center;text-align:center;border:2px dashed var(--line);border-radius:var(--r);background:#fff;color:var(--mut)}
+.waiting b{display:block;color:var(--dg);font-size:clamp(1.2rem,3vh,1.6rem);margin:10px 0 6px}
+.ctrl{display:flex;gap:8px;align-items:center}
+.ctrl button{font:inherit;font-weight:700;border:2px solid var(--line);background:#fff;color:var(--dg);border-radius:999px;padding:6px 14px;cursor:pointer}
+.note{font-size:.8rem;color:var(--mut);margin:6px 0 0}
+.toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:var(--dg);color:#fff;padding:12px 20px;border-radius:999px;font-weight:700;box-shadow:var(--sh);z-index:9;border:2px solid var(--lime);cursor:pointer}
+
+/* Hunting Hills changing picture (under the writing) */
+.home-t{display:flex;flex-direction:column;min-height:0;align-self:stretch;justify-content:center}
+.home-t>*{flex:none}
+.meta{display:flex;align-items:center;gap:10px 18px;flex-wrap:wrap;margin:clamp(10px,2vh,18px) 0 0}
+.meta .words{margin:0}
+/* the box is always a true 4:3 rectangle, as big as the space under the writing allows */
+.home-t>.hh-wrap{flex:1 1 0;min-height:150px;max-height:640px;margin-top:clamp(14px,2.6vh,26px);container-type:size;display:flex;justify-content:flex-start;align-items:flex-start}
+.hh-show{position:relative;margin:0;width:min(100cqw,100cqh*4/3);aspect-ratio:4/3;border-radius:var(--r);overflow:hidden;box-shadow:var(--sh);background:#344ba0;border:6px solid #fff;cursor:pointer}
+.hh-show img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1s ease,transform 6s ease;transform:scale(1.04)}
+.hh-show img.on{opacity:1;transform:none}
+.hh-show figcaption{position:absolute;left:10px;bottom:10px;display:flex;align-items:center;gap:6px;background:#fffe;color:var(--dg);font-weight:700;font-size:.72rem;padding:4px 10px;border-radius:999px;box-shadow:0 4px 14px rgba(0,0,0,.18);max-width:calc(100% - 90px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hh-show figcaption i{flex:none;width:8px;height:8px;border-radius:50%}
+.hh-dots{position:absolute;right:12px;bottom:16px;display:flex;gap:5px}
+.hh-dots b{width:7px;height:7px;border-radius:50%;background:#fff8}
+.hh-dots b.on{background:var(--lime);width:18px;border-radius:4px}
+
+/* ---------- PUZZLE ---------- */
+.pz{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,320px);gap:clamp(16px,3vw,44px)}
+.pz-wrap{min-height:0;min-width:0;container-type:size;display:flex;align-items:center;justify-content:center}
+.pz-board{position:relative;width:min(100cqw,100cqh);aspect-ratio:1;border-radius:18px;overflow:hidden;background:var(--dg2);box-shadow:var(--sh);border:6px solid #fff;touch-action:none;user-select:none;-webkit-user-select:none}
+.pz-tile{position:absolute;left:0;top:0;background-repeat:no-repeat;background-color:#fff;box-shadow:inset 0 0 0 1px #ffffff99;cursor:grab;transition:transform .25s ease,box-shadow .2s,filter .2s;will-change:transform}
+.pz-tile.sel{box-shadow:inset 0 0 0 4px var(--lime);z-index:2;filter:brightness(1.08)}
+.pz-tile.lift{transition:none;z-index:5;cursor:grabbing;box-shadow:0 10px 28px #0006,inset 0 0 0 3px var(--lime);pointer-events:none}
+.pz-board.solved .pz-tile{box-shadow:none}
+.pz-peek{position:absolute;inset:0;z-index:6;background-repeat:no-repeat;background-color:#fff;pointer-events:none}
+.pz-win{position:absolute;inset:0;z-index:7;display:grid;place-items:center;background:#00423899;backdrop-filter:blur(2px);text-align:center;color:#fff;animation:pzIn .4s ease}
+.pz-win>div{background:#fff;color:var(--dg);border-radius:20px;padding:20px 28px;box-shadow:var(--sh);display:grid;gap:6px;justify-items:center}
+.pz-win .big{font-size:2.4rem;line-height:1}
+.pz-win b{font-size:1.6rem}
+.pz-win span{color:var(--mut);font-weight:600}
+@keyframes pzIn{from{opacity:0;transform:scale(.96)}to{opacity:1;transform:none}}
+.pz-side{display:flex;flex-direction:column;gap:clamp(10px,2vh,18px);min-height:0}
+.pz-grp h3{font-size:.95rem;margin-bottom:8px}
+.pz-grow{flex:1 1 auto;min-height:0;display:flex;flex-direction:column}
+.pz-grp h3 small{font-weight:600;color:var(--mut)}
+.pz-pics{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;overflow-y:auto;min-height:72px;padding:3px;margin:-3px;align-content:start}
+.pz-pics button{aspect-ratio:1;border-radius:12px;border:3px solid transparent;padding:0;cursor:pointer;background:#fff center/cover no-repeat;box-shadow:0 2px 8px rgba(0,66,56,.12)}
+.pz-pics button.logo{background-size:82%}
+.pz-pics button[aria-pressed=true]{border-color:var(--lime);box-shadow:0 0 0 2px var(--dg)}
+.pz-seg{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.pz-seg button{font:inherit;font-weight:800;color:var(--dg);background:#fff;border:2px solid var(--line);border-radius:12px;padding:7px 4px;cursor:pointer;display:grid;line-height:1.2}
+.pz-seg small{font-weight:600;color:var(--mut);font-size:.72rem}
+.pz-seg button[aria-pressed=true]{background:var(--dg);color:#fff;border-color:var(--dg)}
+.pz-seg button[aria-pressed=true] small{color:var(--lime2)}
+.pz-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 6px;text-align:center}
+.pz-stats b{display:block;font-size:1.35rem;color:var(--dg);font-variant-numeric:tabular-nums}
+.pz-stats span{font-size:.75rem;color:var(--mut);font-weight:600}
+.pz-btns{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.pz-btn{font:inherit;font-weight:800;border:2px solid var(--dg);background:#fff;color:var(--dg);border-radius:999px;padding:10px 14px;cursor:pointer}
+.pz-btn.dark{background:var(--dg);color:#fff}
+.pz-btn[aria-pressed=true]{background:var(--lime);border-color:var(--lime);color:var(--dg)}
+.pz-tip{margin:0;font-size:.82rem;color:var(--mut)}
+.pz-tip span{display:block;font-weight:700;color:var(--dg);margin-top:4px}
+
+/* ---------- small screens: still one screen per page ---------- */
+@media (max-width:820px){
+  .bar .home-l img{height:26px}
+  .tabs a{padding:8px 10px;font-size:.85rem}
+  #home{grid-template-columns:1fr;grid-template-rows:minmax(0,1fr);align-content:stretch;text-align:center}
+  .logos{justify-content:center}.logos .sep{display:none}
+  .home-t h1{margin:0 auto}.words,.cta{justify-content:center}
+  .home-t>.hh-wrap{align-self:stretch;justify-content:center;margin-top:14px;min-height:140px}
+  .home-t{align-items:center}
+  .meta{justify-content:center}
+  /* phones: the three RDP pictures become a row under the Hunting Hills picture */
+  #home{grid-template-rows:minmax(0,1fr) auto}
+  .collage{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;height:clamp(70px,13vh,130px);margin-top:10px}
+  .collage .a,.collage .b,.collage .c{position:relative;inset:auto;width:auto;height:auto;border:0;border-radius:12px}
+  .collage .c{border:0}.collage .b{border:0}
+  .collage .ring{display:none}
+  .collage figcaption{display:none}
+  .st-grid{grid-template-columns:1fr;grid-template-rows:repeat(3,1fr)}
+  .st .body{padding:10px 14px}
+  .sc-grid{grid-template-columns:1fr;grid-template-rows:1fr 1fr}
+  .sc .time{font-size:clamp(1.8rem,10vw,2.8rem)}
+  .sc ol{gap:6px}.sc li{padding:5px 10px;font-size:.82rem}
+  .sc .arc{width:130px;height:130px;right:-50px;top:-50px}
+  .page-h p{display:none}
+  .pz{grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);gap:10px}
+  .pz-side{min-width:0}
+  .pz-ctl{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .pz-wrap{order:2}
+  .pz-side{order:1;gap:8px}
+  .pz-grp h3,.pz-tip{display:none}
+  .pz-pics{display:flex;overflow-x:auto;overflow-y:hidden;min-height:0;scrollbar-width:none;gap:6px}
+  .pz-pics button{flex:none;width:46px;border-width:2px}
+  .pz-stats{padding:6px}.pz-stats b{font-size:1.05rem}
+  .pz-seg button{padding:4px}.pz-btn{padding:7px 10px}
+  .pz-row{display:grid;grid-template-columns:1.5fr 1fr;gap:8px}
+}
+@media (max-width:420px){.bar{padding:0 10px}.tabs a{padding:7px 8px}.bar .home-l{display:none}.tabs{margin:0 auto}}
+</style>
+</head>
+<body>
+<!-- ================================================================
+     HUNTING HILLS VISIT · one file, four screens (Home, Stations, Schedule, Photos)
+     Words: edit the text between the tags below.
+     Photos on the day: upload to the "images" folder (they appear live).
+     Station pictures load from rdpolytech.ca. To keep your own copy, save it as assets/robotics.jpg, computing.jpg or iaet.jpg.
+     ================================================================ -->
+
+<header class="bar">
+  <a class="home-l" href="#home" aria-label="Home"><img src="assets/logo-rdp.png" alt="Red Deer Polytechnic"></a>
+  <nav class="tabs" aria-label="Pages">
+    <a href="#home">Home</a>
+    <a href="#stations">Stations</a>
+    <a href="#schedule">Schedule</a>
+    <a href="#photos"><span class="dot" aria-hidden="true"></span>Photos</a>
+    <a href="#puzzle">Puzzle</a>
+  </nav>
+</header>
+
+<main class="stage">
+
+  <!-- HOME -->
+  <section class="page" id="home" aria-label="Home">
+    <div class="home-t">
+      <div class="logos">
+        <img src="assets/logo-hunting-hills.png" alt="Hunting Hills High School">
+      </div>
+      <h1>Hunting Hills High School visits Red Deer Polytechnic</h1>
+      <div class="meta">
+        <div class="words" aria-label="Robots, code, automation"><span>Robots</span><span>Code</span><span>Automation</span></div>
+        <span class="when">Thursday, December 17, 2026</span>
+      </div>
+      <!-- Hunting Hills pictures: change every few seconds.
+           Before the visit: assets/hunting-hills-school.jpg, hh-2.jpg, hh-3.jpg, hh-4.jpg (replace the placeholders, same names).
+           On the day: the photos in assets/Dec_17/ (the same ones as the Photos page) take over. -->
+      <div class="hh-wrap"><figure class="hh-show" id="hhShow">
+        <img class="on" alt="Hunting Hills High School building" src="assets/hunting-hills-school.jpg">
+        <img alt="">
+        <figcaption><i style="background:#344ba0"></i><span id="hhCap">Hunting Hills High School</span></figcaption>
+        <div class="hh-dots" id="hhDots" aria-hidden="true"></div>
+      </figure></div>
+    </div>
+    <!-- Home pictures. Three Red Deer Polytechnic pictures (they stay still).
+         Each tries, in order: your own copy in assets/ (home-1.jpg, home-2.jpg, home-3.jpg), then the image on rdpolytech.ca, then a placeholder.
+         Save copies into assets/ so the page never depends on the RDP site. -->
+    <div class="collage">
+      <figure class="a"><img src="assets/home-1.jpg" data-alt="https://rdpolytech.ca/sites/default/files/styles/statistics_x2/public/2025-05/Students%20sitting%20in%20front%20of%20Arts%20Centre.jpg.webp?h=e4ea1978&amp;itok=LIDEsozn|assets/placeholder-robotics.jpg" alt="Students sitting on the grass behind the Arts Centre at Red Deer Polytechnic"><figcaption><i style="background:#aadb1e"></i>Red Deer Polytechnic</figcaption></figure>
+      <figure class="b"><img src="assets/home-2.jpg" data-alt="https://rdpolytech.ca/sites/default/files/styles/postcard_xs_576x576_1x/public/2024-01/BEL_0425_3840px.jpg.webp?h=da8a850f&amp;itok=wgQoxa1d|assets/placeholder-iaet.jpg" alt="Engineering technology students in the instrumentation lab at Red Deer Polytechnic"></figure>
+      <figure class="c"><img src="assets/home-3.jpg" data-alt="https://rdpolytech.ca/sites/default/files/styles/postcard_xs_576x576_1x/public/2025-09/Productivity%20Postcard%20Homepage.jpg.webp?h=9855f42d&amp;itok=DS04rysr|assets/placeholder-computing.jpg" alt="A student and instructor working in a chemistry lab"></figure>
+      <span class="ring" aria-hidden="true"></span>
+    </div>
+  </section>
+
+  <!-- STATIONS -->
+  <section class="page" id="stations" aria-label="Stations">
+    <div class="page-h"><h2>Three stations</h2><p>Every group visits all three</p></div>
+    <div class="st-grid">
+      <article class="st" style="--c:var(--robotics)"><div class="pic"><img src="assets/robotics.jpg" data-alt="https://rdpolytech.ca/sites/default/files/styles/postcard_xs_576x576_1x/public/2024-01/program_mechanicalEngTech_hero_3456.jpg.webp?h=d668167d&amp;itok=0h-VdB4B|assets/placeholder-robotics.jpg" alt="Mechanical engineering technology at Red Deer Polytechnic"></div><div class="body"><h3>Robotics</h3><span class="room">Room 962G</span></div></article>
+      <article class="st" style="--c:var(--computing)"><div class="pic"><img src="assets/computing.jpg" data-alt="https://rdpolytech.ca/sites/default/files/styles/statistics_x2/public/2024-10/AIdip_website_hero.png.webp?h=912e33b2&amp;itok=DAMV73J7|https://rdpolytech.ca/sites/default/files/styles/statistics_x2/public/2024-01/computerProgramming_proof_programHero.jpg.webp?h=4d55fef4&amp;itok=HX90ogue|assets/placeholder-computing.jpg" alt="Students working on laptops in a computing class"></div><div class="body"><h3>Computing</h3><span class="room">Room 907B</span></div></article>
+      <article class="st" style="--c:var(--iaet)"><div class="pic"><img src="assets/iaet.jpg" data-alt="https://rdpolytech.ca/sites/default/files/styles/statistics_x2/public/2024-01/program_instrumentation_hero_3456_option2.jpg.webp?h=8a8ed2ea&amp;itok=YeIFzfpv|https://rdpolytech.ca/sites/default/files/styles/postcard_xs_576x576_1x/public/2024-01/BEL_0425_3840px.jpg.webp?h=da8a850f&amp;itok=wgQoxa1d|assets/placeholder-iaet.jpg" alt="Engineering technology students in the instrumentation lab"></div><div class="body"><h3>Instrumentation &amp; Automation</h3><span class="room">IAET area</span></div></article>
+    </div>
+  </section>
+
+  <!-- SCHEDULE: data-start / data-end switch on the "Happening now" badge on Dec 17 -->
+  <section class="page" id="schedule" aria-label="Schedule">
+    <div class="page-h"><h2>Schedule</h2><p>Thursday, December 17 · we meet at the main entrance</p></div>
+    <div class="sc-grid">
+      <article class="sc" data-start="07:50" data-end="10:00">
+        <div class="lbl">Morning <span class="badge" hidden>Happening now</span></div>
+        <div class="time">8:00 – 10:00</div>
+        <p class="who">Grade 10</p>
+        <ol><li style="--c:var(--robotics)"><i></i>Robotics</li><li style="--c:var(--computing)"><i></i>Computing</li><li style="--c:var(--iaet)"><i></i>Instrumentation &amp; Automation</li></ol>
+        <span class="arc" aria-hidden="true"></span>
+      </article>
+      <article class="sc" data-start="11:50" data-end="14:00">
+        <div class="lbl">Afternoon <span class="badge" hidden>Happening now</span></div>
+        <div class="time">12:00 – 2:00</div>
+        <p class="who">Grades 11 and 12</p>
+        <ol><li style="--c:var(--robotics)"><i></i>Robotics</li><li style="--c:var(--iaet)"><i></i>Instrumentation &amp; Automation</li><li style="--c:var(--computing)"><i></i>Computing</li></ol>
+        <span class="arc" aria-hidden="true"></span>
+      </article>
+    </div>
+  </section>
+
+  <!-- PHOTOS: live slideshow, filled automatically from the images folder -->
+  <section class="page" id="photos" aria-label="Photos">
+    <div class="page-h"><h2>Live photos</h2>
+      <div class="ctrl"><span id="status" aria-live="polite" style="color:var(--mut);font-weight:600"></span><button id="playBtn" hidden>Pause</button></div>
+    </div>
+    <div class="waiting" id="waiting">
+      <div><div style="font-size:2.4rem" aria-hidden="true">📷</div><b>Photos start on December 17</b>Keep this page open: new photos appear on their own.</div>
+    </div>
+    <div class="show" id="show" hidden>
+      <div class="viewer" id="viewer">
+        <button class="vbtn p" id="prev" aria-label="Previous photo">‹</button>
+        <button class="vbtn n" id="next" aria-label="Next photo">›</button>
+      </div>
+      <div class="thumbs" id="thumbs" aria-label="All photos"></div>
+    </div>
+    <p class="note">Photos are shared with permission. To have one removed, contact the event team.</p>
+  </section>
+
+  <!-- PUZZLE: picture puzzle with RDP and Hunting Hills pictures (and photos from the day) -->
+  <section class="page" id="puzzle" aria-label="Picture puzzle">
+    <div class="page-h"><h2>Picture puzzle</h2><p>Swap the pieces to rebuild the picture</p></div>
+    <div class="pz">
+      <div class="pz-wrap"><div class="pz-board" id="pzBoard" aria-label="Puzzle board">
+        <div class="pz-peek" id="pzPeek" hidden></div>
+        <div class="pz-win" id="pzWin" hidden><div><div class="big" aria-hidden="true">🎉</div><b>Solved!</b><span id="pzWinTxt"></span><button class="pz-btn dark" id="pzAgain">Play again</button></div></div>
+      </div></div>
+      <aside class="pz-side">
+        <div class="pz-grp pz-grow"><h3>1. Pick a picture <small id="pzCount"></small></h3><div class="pz-pics" id="pzPics"></div></div>
+        <div class="pz-grp"><h3>2. Pick a size</h3>
+          <div class="pz-seg" id="pzSize" role="group" aria-label="Puzzle size">
+            <button data-n="3" aria-pressed="true">3 × 3<small>Easy</small></button>
+            <button data-n="4" aria-pressed="false">4 × 4<small>Medium</small></button>
+            <button data-n="5" aria-pressed="false">5 × 5<small>Hard</small></button>
+          </div>
+        </div>
+        <div class="pz-stats" aria-live="polite">
+          <div><b id="pzMoves">0</b><span>moves</span></div>
+          <div><b id="pzTime">0:00</b><span>time</span></div>
+          <div><b id="pzOk">0/9</b><span>in place</span></div>
+        </div>
+        <div class="pz-btns">
+          <button class="pz-btn dark" id="pzShuffle">Shuffle</button>
+          <button class="pz-btn" id="pzPeekBtn" aria-pressed="false">Peek</button>
+        </div>
+        <p class="pz-tip">Tap a piece, then tap where it goes. Or drag it.<span id="pzBest"></span></p>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<div class="toast" id="toast" role="status" hidden></div>
+
+<script>
+(() => {
+  const VISIT_DATE = '2026-12-17';   // "Live" badges only show on this date
+  const CHECK_EVERY = 20000;         // ms between checks for new photos
+  const SLIDE_EVERY = 6000;          // ms per photo in the slideshow
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const SHORT = { day: 'The day', robotics: 'Robotics', computing: 'Computing', iaet: 'IA' };
+  const NAME = { day: 'The day', robotics: 'Robotics', computing: 'Computing', iaet: 'Instrumentation & Automation' };
+
+  // ----- pages -----
+  const PAGES = ['home', 'stations', 'schedule', 'photos', 'puzzle'];
+  function go() {
+    const id = PAGES.includes(location.hash.slice(1)) ? location.hash.slice(1) : 'home';
+    PAGES.forEach(p => $(p).classList.toggle('on', p === id));
+    document.querySelectorAll('.tabs a').forEach(a => a.getAttribute('href') === '#' + id ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
+    onPhotos = id === 'photos'; onHome = id === 'home'; if (onPhotos) startAuto(); else stopAuto();
+    if (id === 'puzzle') pzOpen();
+  }
+  addEventListener('hashchange', go);
+
+  // ----- live state on the day -----
+  function liveNow() {
+    const now = new Date(), today = now.toLocaleDateString('en-CA'), hm = now.toTimeString().slice(0, 5);
+    let live = false;
+    document.querySelectorAll('.sc').forEach(s => { const on = today === VISIT_DATE && hm >= s.dataset.start && hm <= s.dataset.end; s.querySelector('.badge').hidden = !on; live = live || on; });
+    document.body.classList.toggle('is-live', live);
+    return live;
+  }
+
+  // ----- photos -----
+  let items = [], seen = null, cur = 0, onPhotos = false, onHome = true, auto = null, paused = false;
+  const fresh = new Set();
+  // Photos come from assets/Dec_17/. Two ways to find them, merged:
+  //  1. photos.json, written by build.js on Render / Vercel
+  //  2. the folder listing, when the server shows one (VS Code Live Server, "npx serve", Python, Apache...)
+  // so new pictures show up even if build.js has not run yet.
+  const FOLDER = 'assets/Dec_17/';
+  const IMG_EXT = /\.(jpe?g|png|webp|gif|avif)$/i, VID_EXT = /\.(mp4|webm|mov|m4v)$/i;
+  function describe(file, src) {
+    const base = file.replace(/\.[^.]+$/, '');
+    let parts = base.split(/_+/), time = null, station = 'day';
+    if (/^\d{4}$/.test(parts[0]) && +parts[0].slice(0, 2) < 24 && +parts[0].slice(2) < 60) { time = parts[0].slice(0, 2) + ':' + parts[0].slice(2); parts = parts.slice(1); }
+    if (parts.length && ['robotics', 'computing', 'iaet', 'day'].includes(parts[0].toLowerCase())) { station = parts[0].toLowerCase(); parts = parts.slice(1); }
+    let caption = parts.join(' ').replace(/-+/g, ' ').replace(/\s+/g, ' ').trim();
+    if (/^(img|dsc|dscn|pxl|vid|mov|photo|image)?\s?[\d\s]+$/i.test(caption)) caption = '';
+    if (caption) caption = caption[0].toUpperCase() + caption.slice(1);
+    return { src, type: VID_EXT.test(file) ? 'video' : 'image', station, time, caption };
+  }
+  async function fromJson() {
+    try { const r = await fetch('photos.json?t=' + Date.now(), { cache: 'no-store' }); if (!r.ok) return []; return (await r.json()).items || []; }
+    catch { return []; }
+  }
+  async function fromListing() {
+    try {
+      const r = await fetch(FOLDER + '?t=' + Date.now(), { cache: 'no-store' }); if (!r.ok) return [];
+      const html = await r.text(), out = [], dir = new URL(FOLDER, location.href);
+      for (const m of html.matchAll(/href\s*=\s*["']([^"'?#]+)["']/gi)) {
+        const u = new URL(m[1], dir); if (!u.pathname.startsWith(dir.pathname)) continue;
+        const file = decodeURIComponent(u.pathname.slice(dir.pathname.length)); if (!file || file.includes('/') || file.startsWith('.')) continue;
+        if (IMG_EXT.test(file) || VID_EXT.test(file)) out.push(describe(file, FOLDER + encodeURIComponent(file)));
+      }
+      return out;
+    } catch { return []; }
+  }
+  async function load(first) {
+    const [a, b] = await Promise.all([fromJson(), fromListing()]);
+    const byName = new Map();
+    [...a, ...b].forEach(i => { const k = decodeURIComponent(i.src.split('/').pop()); if (!byName.has(k)) byName.set(k, i); });
+    const data = { items: [...byName.values()].sort((x, y) => (y.time || '').localeCompare(x.time || '') || y.src.localeCompare(x.src)) };
+    if (location.protocol === 'file:') $('waiting').querySelector('div').innerHTML = '<div style="font-size:2.4rem" aria-hidden="true">📷</div><b>Open the site through a web server to see the photos</b>Browsers block reading a folder when index.html is opened by double-clicking. See README: "Testing on your own computer".';
+    const prev = seen; seen = new Set(data.items.map(i => i.src));
+    const added = prev ? data.items.filter(i => !prev.has(i.src)) : [];
+    const keep = items[cur] && items[cur].src;
+    items = data.items;
+    added.forEach(i => fresh.add(i.src));
+    if (added.length) cur = 0;                                   // newest photo goes on screen
+    else if (keep) cur = Math.max(0, items.findIndex(i => i.src === keep));
+    const n = items.length, live = liveNow();
+    $('waiting').hidden = n > 0; $('show').hidden = n === 0; $('playBtn').hidden = n < 2;
+    $('status').textContent = n ? `${live ? 'Live · ' : ''}${n} photo${n === 1 ? '' : 's'}` : '';
+    if (n) { thumbs(); show(cur); }
+    hhList(); pzRefresh();
+    if (added.length && !first) toast(`${added.length} new ${added.length === 1 ? 'photo' : 'photos'}`);
+  }
+  function media(it, cls) {
+    return it.type === 'video'
+      ? `<video class="${cls}" src="${esc(it.src)}" muted playsinline autoplay loop></video>`
+      : `<img class="${cls}" src="${esc(it.src)}" alt="${esc(it.caption || NAME[it.station] + ' photo')}">`;
+  }
+  function show(i) {
+    if (!items.length) return;
+    cur = (i + items.length) % items.length; const it = items[cur];
+    const v = $('viewer'); v.querySelectorAll('img,video,.cap,.newpill').forEach(e => e.remove());
+    v.insertAdjacentHTML('afterbegin', media(it, ''));
+    const el = v.querySelector('img,video'); requestAnimationFrame(() => el.classList.add('in'));
+    v.insertAdjacentHTML('beforeend', `<div class="cap"><span>${esc(it.caption || NAME[it.station])}${it.time ? ' · ' + esc(it.time) : ''}</span><span class="tag ${it.station}" style="--c:var(--${it.station})">${SHORT[it.station]}</span></div>` + (fresh.has(it.src) ? '<span class="newpill">New</span>' : ''));
+    fresh.delete(it.src);
+    document.querySelectorAll('#thumbs button').forEach((b, k) => { b.setAttribute('aria-current', k === cur); if (k === cur) b.scrollIntoView({ block: 'nearest', inline: 'nearest' }); });
+  }
+  function thumbs() {
+    $('thumbs').innerHTML = items.map((it, k) => `<button aria-label="Photo ${k + 1}">${it.type === 'video' ? `<video src="${esc(it.src)}#t=0.1" muted preload="metadata"></video>` : `<img src="${esc(it.src)}" alt="" loading="lazy">`}</button>`).join('');
+    $('thumbs').querySelectorAll('button').forEach((b, k) => b.onclick = () => { show(k); restartAuto(); });
+  }
+  const startAuto = () => { stopAuto(); if (!paused && items.length > 1) auto = setInterval(() => show(cur + 1), SLIDE_EVERY); };
+  const stopAuto = () => { clearInterval(auto); auto = null; };
+  const restartAuto = () => { if (onPhotos) startAuto(); };
+  $('prev').onclick = () => { show(cur - 1); restartAuto(); };
+  $('next').onclick = () => { show(cur + 1); restartAuto(); };
+  $('playBtn').onclick = () => { paused = !paused; $('playBtn').textContent = paused ? 'Play' : 'Pause'; paused ? stopAuto() : startAuto(); };
+  addEventListener('keydown', e => { if (!onPhotos) return; if (e.key === 'ArrowLeft') $('prev').click(); if (e.key === 'ArrowRight') $('next').click(); });
+
+
+  // ----- Hunting Hills changing picture on the home page -----
+  const HH_EVERY = 4500;             // ms per picture
+  const HH_PICTURES = [              // shown until photos are added to assets/Dec_17/
+    { src: 'assets/hunting-hills-school.jpg', cap: 'Hunting Hills High School' },
+    { src: 'assets/hh-2.jpg', cap: 'Hunting Hills High School' },
+    { src: 'assets/hh-3.jpg', cap: 'Hunting Hills High School' },
+    { src: 'assets/hh-4.jpg', cap: 'Hunting Hills High School' },
+  ];
+  let hh = HH_PICTURES, hhAt = 0, hhLive = false, hhKey = '';
+  function hhList() {
+    const photos = items.filter(i => i.type === 'image');      // same photos as the Photos page
+    const next = photos.length ? photos.map(i => ({ src: i.src, cap: i.caption || NAME[i.station], k: items.indexOf(i), st: i.station })) : HH_PICTURES;
+    const key = next.map(i => i.src).join('|'); if (key === hhKey) return;
+    hhKey = key; hh = next; hhLive = photos.length > 0; hhAt = -1; hhNext();
+  }
+  function hhNext() {
+    if (!hh.length) return;
+    hhAt = (hhAt + 1) % hh.length; const p = hh[hhAt];
+    const box = $('hhShow'), [a, b] = box.querySelectorAll('img'), front = a.classList.contains('on') ? a : b, back = front === a ? b : a;
+    const swap = () => { back.classList.add('on'); front.classList.remove('on'); back.alt = p.cap; $('hhCap').textContent = hhLive ? p.cap : 'Hunting Hills High School'; $('hhShow').querySelector('figcaption i').style.background = hhLive && p.st !== 'day' ? `var(--${p.st})` : '#344ba0'; };
+    if (back.getAttribute('src') === p.src && back.complete) swap(); else { back.onload = swap; back.onerror = () => { back.onerror = null; if (hh.length > 1) hhNext(); }; back.src = p.src; }
+    const n = Math.min(hh.length, 8);
+    $('hhDots').innerHTML = hh.length > 1 ? Array.from({ length: n }, (_, k) => `<b${k === hhAt % n ? ' class="on"' : ''}></b>`).join('') : '';
+  }
+  setInterval(() => { if (onHome && !document.hidden && hh.length > 1) hhNext(); }, HH_EVERY);
+  $('hhShow').onclick = () => { if (hhLive) { location.hash = '#photos'; show(hh[hhAt].k); restartAuto(); } else location.hash = '#photos'; };
+
+  // ----- picture puzzle -----
+  // Pictures to choose from. Each tries its sources in order (own copy, rdpolytech.ca, drawn backup).
+  // Add your own: { key: 'my-pic', label: 'My picture', srcs: ['assets/my-pic.jpg'] }  (add fit: 'contain' for logos)
+  const PZ_PICTURES = [
+    { key: 'hh-school', label: 'Hunting Hills High School', srcs: ['assets/hunting-hills-school.jpg'] },
+    { key: 'rdp-arts', label: 'RDP Arts Centre', srcs: ['assets/home-1.jpg', 'https://rdpolytech.ca/sites/default/files/styles/statistics_x2/public/2025-05/Students%20sitting%20in%20front%20of%20Arts%20Centre.jpg.webp?h=e4ea1978&itok=LIDEsozn', 'assets/placeholder-robotics.jpg'] },
+    { key: 'rdp-iaet', label: 'RDP instrumentation lab', srcs: ['assets/home-2.jpg', 'https://rdpolytech.ca/sites/default/files/styles/postcard_xs_576x576_1x/public/2024-01/BEL_0425_3840px.jpg.webp?h=da8a850f&itok=wgQoxa1d', 'assets/placeholder-iaet.jpg'] },
+    { key: 'rdp-lab', label: 'RDP science lab', srcs: ['assets/home-3.jpg', 'https://rdpolytech.ca/sites/default/files/styles/postcard_xs_576x576_1x/public/2025-09/Productivity%20Postcard%20Homepage.jpg.webp?h=9855f42d&itok=DS04rysr', 'assets/placeholder-computing.jpg'] },
+    { key: 'rdp-ai', label: 'RDP computing students', srcs: ['assets/computing.jpg', 'https://rdpolytech.ca/sites/default/files/styles/statistics_x2/public/2024-10/AIdip_website_hero.png.webp?h=912e33b2&itok=DAMV73J7', 'assets/placeholder-computing.jpg'] },
+  ];
+  const PZ_LIVE_MAX = Infinity;      // photos from assets/Dec_17/ added to the picture list (all of them; use a number to limit)
+  const pz = { pics: [], pic: null, n: 3, perm: [], sel: -1, moves: 0, t0: 0, tick: null, done: false, opened: false };
+  const pzBoard = $('pzBoard'), pzCache = new Map();
+  function pzResolve(p) {                       // first source that loads, with its size
+    if (pzCache.has(p.key)) return pzCache.get(p.key);
+    const job = new Promise(res => {
+      let i = 0;
+      const tryNext = () => {
+        if (i >= p.srcs.length) return res(null);
+        const im = new Image(), src = p.srcs[i];
+        im.onload = () => res({ src, w: im.naturalWidth, h: im.naturalHeight });
+        im.onerror = () => { i++; tryNext(); };
+        im.src = src;
+      };
+      tryNext();
+    });
+    pzCache.set(p.key, job); return job;
+  }
+  async function pzPicList() {
+    const live = items.filter(i => i.type === 'image').slice(0, PZ_LIVE_MAX)
+      .map(i => ({ key: 'live:' + i.src, label: i.caption || 'Photo from the day', srcs: [i.src] }));
+    const all = [...PZ_PICTURES, ...live];
+    const ok = await Promise.all(all.map(async p => ({ ...p, img: await pzResolve(p) })));
+    return ok.filter(p => p.img);
+  }
+  async function pzRefresh() {
+    if (!pz.opened) return;
+    const list = await pzPicList();
+    const key = list.map(p => p.key).join('|'); if (key === pzRefresh.key) return; pzRefresh.key = key;
+    pz.pics = list;
+    $('pzPics').innerHTML = list.map((p, k) => `<button data-k="${k}" class="${p.fit === 'contain' ? 'logo' : ''}" aria-pressed="${pz.pic && pz.pic.key === p.key}" aria-label="${esc(p.label)}" title="${esc(p.label)}" style="background-image:url('${esc(p.img.src)}')"></button>`).join('');
+    $('pzPics').querySelectorAll('button').forEach(b => b.onclick = () => pzNew(pz.pics[+b.dataset.k], pz.n));
+    $('pzCount').textContent = `(${list.length})`;
+    if (!pz.pic && list.length) pzNew(list[0], pz.n);
+  }
+  function pzOpen() { if (!pz.opened) { pz.opened = true; pzRefresh(); } else pzLayout(); }
+  function pzNew(pic, n) {
+    pz.pic = pic; pz.n = n; pz.done = false; pz.sel = -1; pz.moves = 0; pz.t0 = 0;
+    clearInterval(pz.tick); $('pzWin').hidden = true; pzBoard.classList.remove('solved'); pzPeekSet(false);
+    document.querySelectorAll('#pzPics button').forEach(b => b.setAttribute('aria-pressed', pz.pics[+b.dataset.k].key === pic.key));
+    document.querySelectorAll('#pzSize button').forEach(b => b.setAttribute('aria-pressed', +b.dataset.n === n));
+    pzBoard.querySelectorAll('.pz-tile').forEach(t => t.remove());
+    const N = n * n;
+    for (let k = 0; k < N; k++) {
+      const t = document.createElement('div'); t.className = 'pz-tile'; t.dataset.piece = k;
+      t.style.width = t.style.height = (100 / n) + '%'; pzBoard.prepend(t);
+    }
+    // shuffle: different from the answer, with only a few pieces already in place
+    let perm;
+    do { perm = [...Array(N).keys()]; for (let i = N - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [perm[i], perm[j]] = [perm[j], perm[i]]; } }
+    while (perm.filter((v, i) => v === i).length > Math.floor(n / 2));
+    pz.perm = perm; pzLayout(); pzStats();
+    let best = null; try { best = JSON.parse(localStorage.getItem('pz-best-' + pic.key + '-' + n)); } catch {}
+    $('pzBest').textContent = best ? `Best on this one: ${best.moves} moves, ${pzFmt(best.secs)}` : '';
+  }
+  function pzBox(B) {                           // where the whole picture sits inside the square board
+    const { w, h } = pz.pic.img, contain = pz.pic.fit === 'contain';
+    const sc = contain ? Math.min(B * .86 / w, B * .86 / h) : Math.max(B / w, B / h);
+    const W = w * sc, H = h * sc; return { W, H, x: (B - W) / 2, y: (B - H) / 2 };
+  }
+  function pzLayout() {
+    if (!pz.pic) return;
+    const B = pzBoard.clientWidth; if (!B) return;
+    const n = pz.n, t = B / n, box = pzBox(B), url = `url("${pz.pic.img.src}")`;
+    pzBoard.querySelectorAll('.pz-tile').forEach(el => {
+      const k = +el.dataset.piece, r = Math.floor(k / n), c = k % n;
+      el.style.backgroundImage = url; el.style.backgroundSize = `${box.W}px ${box.H}px`;
+      el.style.backgroundPosition = `${box.x - c * t}px ${box.y - r * t}px`;
+    });
+    const pk = $('pzPeek'); pk.style.backgroundImage = url; pk.style.backgroundSize = `${box.W}px ${box.H}px`; pk.style.backgroundPosition = `${box.x}px ${box.y}px`;
+    pzPlace();
+  }
+  const pzTile = k => pzBoard.querySelector(`.pz-tile[data-piece="${k}"]`);
+  const pzAt = (p, n) => `translate(${(p % n) * 100}%, ${Math.floor(p / n) * 100}%)`;
+  function pzPlace() {
+    pz.perm.forEach((piece, p) => { const el = pzTile(piece); el.style.transform = pzAt(p, pz.n); el.classList.toggle('sel', p === pz.sel); });
+  }
+  function pzFmt(s) { return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0'); }
+  function pzStats() {
+    $('pzMoves').textContent = pz.moves;
+    $('pzOk').textContent = `${pz.perm.filter((v, i) => v === i).length}/${pz.n * pz.n}`;
+    $('pzTime').textContent = pzFmt(pz.t0 ? Math.floor((Date.now() - pz.t0) / 1000) : 0);
+  }
+  function pzSwap(a, b) {
+    if (a === b || pz.done) return;
+    [pz.perm[a], pz.perm[b]] = [pz.perm[b], pz.perm[a]];
+    pz.moves++; pz.sel = -1;
+    if (!pz.t0) { pz.t0 = Date.now(); pz.tick = setInterval(pzStats, 1000); }
+    pzPlace(); pzStats();
+    if (pz.perm.every((v, i) => v === i)) pzWin();
+  }
+  function pzWin() {
+    pz.done = true; clearInterval(pz.tick); pzBoard.classList.add('solved');
+    const secs = Math.max(1, Math.floor((Date.now() - pz.t0) / 1000)), key = 'pz-best-' + pz.pic.key + '-' + pz.n;
+    let best = null; try { best = JSON.parse(localStorage.getItem(key)); } catch {}
+    const record = !best || pz.moves < best.moves || (pz.moves === best.moves && secs < best.secs);
+    if (record) try { localStorage.setItem(key, JSON.stringify({ moves: pz.moves, secs })); } catch {}
+    $('pzWinTxt').textContent = `${pz.moves} moves in ${pzFmt(secs)}${record && best ? ' · new best!' : ''}`;
+    setTimeout(() => { $('pzWin').hidden = false; }, 450);
+  }
+  // tap-to-swap and drag-to-swap
+  let pzDrag = null;
+  pzBoard.addEventListener('pointerdown', e => {
+    const el = e.target.closest('.pz-tile'); if (!el || pz.done) return;
+    e.preventDefault();
+    pzDrag = { el, pos: pz.perm.indexOf(+el.dataset.piece), x: e.clientX, y: e.clientY, moved: false, id: e.pointerId };
+  });
+  addEventListener('pointermove', e => {
+    if (!pzDrag || e.pointerId !== pzDrag.id) return;
+    const dx = e.clientX - pzDrag.x, dy = e.clientY - pzDrag.y;
+    if (!pzDrag.moved && Math.hypot(dx, dy) < 8) return;
+    pzDrag.moved = true; pzDrag.el.classList.add('lift');
+    pzDrag.el.style.transform = `${pzAt(pzDrag.pos, pz.n)} translate(${dx}px, ${dy}px)`;
+  });
+  addEventListener('pointerup', e => {
+    if (!pzDrag || e.pointerId !== pzDrag.id) return;
+    const d = pzDrag; pzDrag = null;
+    const under = d.moved && document.elementFromPoint(e.clientX, e.clientY);   // read before the dragged piece can be hit again
+    d.el.classList.remove('lift');
+    if (d.moved) {
+      const t = under && under.closest('.pz-tile');
+      if (t && t !== d.el) pzSwap(d.pos, pz.perm.indexOf(+t.dataset.piece)); else pzPlace();
+    } else if (pz.sel < 0) { pz.sel = d.pos; pzPlace(); }
+    else if (pz.sel === d.pos) { pz.sel = -1; pzPlace(); }
+    else pzSwap(pz.sel, d.pos);
+  });
+  addEventListener('pointercancel', () => { if (pzDrag) { pzDrag.el.classList.remove('lift'); pzDrag = null; pzPlace(); } });
+  function pzPeekSet(on) { $('pzPeek').hidden = !on; $('pzPeekBtn').setAttribute('aria-pressed', on); }
+  $('pzPeekBtn').onclick = () => pzPeekSet($('pzPeek').hidden);
+  $('pzShuffle').onclick = () => pz.pic && pzNew(pz.pic, pz.n);
+  $('pzAgain').onclick = () => pzNew(pz.pic, pz.n);
+  document.querySelectorAll('#pzSize button').forEach(b => b.onclick = () => pz.pic && pzNew(pz.pic, +b.dataset.n));
+  new ResizeObserver(() => pzLayout()).observe(pzBoard);
+
+  function toast(msg) {
+    const t = $('toast'); t.textContent = msg + ' · tap to view'; t.hidden = false;
+    t.onclick = () => { t.hidden = true; location.hash = '#photos'; };
+    clearTimeout(toast.h); toast.h = setTimeout(() => t.hidden = true, 6000);
+  }
+
+  // picture fallback: own copy in assets/ -> rdpolytech.ca -> drawn placeholder
+  document.querySelectorAll('img[data-alt]').forEach(img => {
+    const next = () => { const list = (img.dataset.alt || '').split('|').filter(Boolean); if (!list.length) { img.onerror = null; return; } img.dataset.alt = list.slice(1).join('|'); img.src = list[0]; };
+    img.onerror = next; if (img.complete && img.naturalWidth === 0) next();
+  });
+
+  go(); load(true);
+  setInterval(() => { if (!document.hidden) load(false); }, CHECK_EVERY);
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) load(false); });
+})();
+</script>
+</body>
+</html>
