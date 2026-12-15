@@ -7,13 +7,16 @@ HuntingHill/
 │   ├── Dec_17/  ON THE DAY: drop photos and videos here (they appear live)
 │   └── ...      logos, the Hunting Hills photos and drawn backup pictures
 ├── build.js     makes the photo list (photos.json) on each upload (don't edit)
+├── server.js    only for a Render Web Service (a Static Site ignores it)
+├── package.json tells Render how to build and start (don't edit)
 └── README.md    this guide
 ```
 
 ## Set up once (about 10 minutes)
 1. Make a **private** GitHub repository called `HuntingHill` and upload these files, keeping the `assets/Dec_17` folder (it holds an empty `.gitkeep` file so GitHub keeps it). Add your co-organizers as collaborators.
 2. Connect a host. Pick one:
-   - **Render**: New → Static Site → pick the repo. Build command `node build.js`, Publish directory `./`
+   - **Render Static Site (recommended)**: New → **Static Site** (not Web Service) → pick the repo. Build command `node build.js`, Publish directory `.`
+   - **Render Web Service** (if you already made one): Settings → Build command `npm run build`, Start command `npm start`. This uses `server.js`. On Render's free plan a web service falls asleep after about 15 minutes with no visitors and takes up to a minute to wake, so the Static Site is better on the day.
    - **Vercel**: Add New → Project → pick the repo. Framework preset **Other**, Build command `node build.js`, leave Output directory empty (it then uses this folder).
 3. Done: every upload to GitHub now updates the live site by itself in about a minute.
 
