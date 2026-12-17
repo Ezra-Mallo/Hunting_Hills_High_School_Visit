@@ -282,6 +282,7 @@ h1,h2,h3{margin:0;line-height:1.08;letter-spacing:-.025em;color:var(--dg)}
     </div>
   </section>
 
+
   <!-- SCHEDULE: data-start / data-end switch on the "Happening now" badge on Dec 17 -->
   <section class="page" id="schedule" aria-label="Schedule">
     <div class="page-h"><h2>Schedule</h2><p>Thursday, December 17 · we meet at the main entrance</p></div>
@@ -303,6 +304,8 @@ h1,h2,h3{margin:0;line-height:1.08;letter-spacing:-.025em;color:var(--dg)}
     </div>
   </section>
 
+
+
   <!-- PHOTOS: live slideshow, filled automatically from the images folder -->
   <section class="page" id="photos" aria-label="Photos">
     <div class="page-h"><h2>Live photos</h2>
@@ -320,6 +323,7 @@ h1,h2,h3{margin:0;line-height:1.08;letter-spacing:-.025em;color:var(--dg)}
     </div>
     <p class="note">Photos are shared with permission. To have one removed, contact the event team.</p>
   </section>
+
 
   <!-- PUZZLE: picture puzzle with RDP and Hunting Hills pictures (and photos from the day) -->
   <section class="page" id="puzzle" aria-label="Picture puzzle">
@@ -374,6 +378,7 @@ h1,h2,h3{margin:0;line-height:1.08;letter-spacing:-.025em;color:var(--dg)}
     onPhotos = id === 'photos'; onHome = id === 'home'; if (onPhotos) startAuto(); else stopAuto();
     if (id === 'puzzle') pzOpen();
   }
+  
   addEventListener('hashchange', go);
 
   // ----- live state on the day -----
